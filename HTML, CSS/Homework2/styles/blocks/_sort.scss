@@ -1,0 +1,111 @@
+.sort {
+    display: flex;
+    gap: 28px;
+    margin-top: 13px;
+    min-width: 360px;
+    z-index: 5;
+
+    @media(max-width: 1188px) {
+        justify-content: end;
+    }
+
+    @media(max-width: 479px) {
+        gap: 23px;
+        min-width: 260px;
+    }
+
+    @media(max-width: 349px) {
+        gap: 15px;
+    }
+
+    &__item {
+        position: relative;
+        z-index: 5;
+
+        &[open] .sort__summary {
+            color: $main-color;
+        }
+
+        &[open] svg path {
+            fill: $main-color;
+        }
+    }
+
+    &__summary {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        color: #6F6E6E;
+        font-size: 14px;
+        text-transform: uppercase;
+        transition: color .5s;
+        cursor: pointer;
+
+        @media(max-width: 479px) {
+            font-size: 12px;
+        }
+
+        &:hover {
+            color: $main-color;
+
+            & svg path {
+                fill: $main-color;
+            }
+        }
+
+        & svg path {
+            margin-top: 2px;
+            transition: all .5s;
+        }
+    }
+
+    &__info {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        padding: 7px 15px 11px 9px;
+        min-width: 79px;
+        top: 24px;
+        left: -9px;
+        background-color: $white-color;
+        box-shadow: 6px 4px 35px 0 rgba(0, 0, 0, 0.21);
+    }
+
+    &__info-item {
+        display: flex;
+        color: #6F6E6E;
+        font-size: 14px;
+        text-transform: uppercase;
+        transition: color .5s;
+
+        &:hover {
+            color: $main-color;
+        }
+
+        & label {
+            padding-left: 7px;
+            cursor: pointer;
+        }
+
+        & #quantity {
+            max-width: 40px;
+            color: #6F6E6E;
+            border: none;
+        }
+
+        & #quantity:focus,
+        & #quantity:active {
+            outline: 0;
+            outline-offset: 0;
+        }
+    }
+
+    &__info-select {
+        cursor: pointer;
+
+        &:checked~label {
+            color: $main-color;
+        }
+    }
+}

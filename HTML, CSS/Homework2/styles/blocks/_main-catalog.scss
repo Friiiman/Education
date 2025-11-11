@@ -1,0 +1,36 @@
+.main-catalog {
+    padding-top: 38px;
+    padding-bottom: 96px;
+
+    & .center-container {
+
+        @media(max-width: 649px) {
+            padding-right: 8px;
+            padding-left: 8px;
+        }
+    }
+
+    &__filter-sort {
+        display: flex;
+        gap: 30px;
+
+        @media(max-width: 1188px) {
+            justify-content: center;
+            max-width: 736px;
+            margin: 0 auto;
+        }
+    }
+
+    &__items {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 360px));
+        grid-template-rows: repeat(auto-fit, minmax(580px, 1fr));
+        justify-content: center;
+        gap: 30px;
+        margin-bottom: 48px;
+
+        @media(max-width: 1216px) {
+            gap: 16px;
+        }
+    }
+}

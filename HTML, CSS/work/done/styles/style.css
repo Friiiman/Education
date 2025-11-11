@@ -1,0 +1,590 @@
+/* roboto-regular - cyrillic_latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Roboto';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../styles/fonts/roboto-v30-cyrillic_latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+/* roboto-italic - cyrillic_latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Roboto';
+    font-style: italic;
+    font-weight: 400;
+    src: url('../styles/fonts/roboto-v30-cyrillic_latin-italic.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+  /* fira-sans-500 - cyrillic_latin */
+@font-face {
+    font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+    font-family: 'Fira Sans';
+    font-style: normal;
+    font-weight: 500;
+    src: url('../styles/fonts/fira-sans-v17-cyrillic_latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+
+/* СБРОС СТИЛЕЙ */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* СТИЛИЗАЦИЯ ОСНОВНЫХ ЭЛЕМЕНТОВ */
+
+body {
+    font-family: Roboto, sans-serif;
+    font-style: normal;
+    color: #202020;
+    background-color: #ede9e0;
+}
+
+h1, h2, h3 {
+    font-family: Fira Sans, sans-serif;
+}
+
+.page-header, .page-main, .page-footer {
+    max-width: 1024px;
+    margin: 0 auto;
+}
+
+.wrapper {
+    margin: 0 auto;
+    max-width: 1280px;
+    background-image: url(img/dog.png);
+    background-repeat: no-repeat;
+    background-position: 135px 0;
+}
+
+
+/* СТИЛИЗАЦИЯ HEADER */
+
+.page-header {
+    display: flex;
+    align-items: center;
+    padding-top: 10px;
+    margin-bottom: 137px;
+    padding-left: 38px;
+    padding-right: 38px;
+}
+
+.page-header__logo {
+    margin-right: 220px;
+}
+
+.main-nav {
+    display: flex;
+}
+
+.main-nav__link {
+    margin-right: 29px;
+    color: #202020;
+}
+
+.main-nav__link:hover {
+    margin-right: 29px;
+    color: #510fad;
+}
+
+.page-header__phone {
+    color: #510fad;
+}
+
+.page-header__phone:hover {
+    color: #737274;
+}
+
+
+/* СТИЛИЗАЦИЯ PROMO */
+
+.promo {
+    display: flex;
+    flex-direction: column;
+    width: 510px;
+    margin-left: 360px;
+    margin-bottom: 202px;
+}
+
+.promo__main-title {
+    font-size: 48px;
+    margin-bottom: 46px;
+}
+
+.promo__slogan {
+    text-transform: uppercase;
+    padding-left: 9px;
+    border-left: #510fad solid 1px;
+}
+
+
+/* СТИЛИЗАЦИЯ ABOUT */
+
+.about {
+    margin-bottom: 147px;
+    padding-top: 187px;
+    padding-bottom: 195px;
+    background-image: url(./img/backround_shape.png);
+    background-repeat: no-repeat;
+}
+
+.about__text {
+    max-width: 355px;
+    margin-left: 365px;
+    margin-bottom: 82px;
+}
+
+.about__title {
+    font-size: 36px;
+    letter-spacing: 3px;
+    margin-bottom: 30px;
+    color: #fff;
+}
+
+.about__description {
+    line-height: 30px;
+    color: #b8adc8;
+}
+
+.about__advantages {
+    display: flex;
+    margin: 0 40px;
+    justify-content: space-between;
+}
+
+.about__advantages-img {
+    width: 48%;
+    border-radius: 10px;
+    box-shadow: -20px 0px 50px 0 rgba(0, 0, 0, 0.5);
+}
+
+.about__advantages-text {
+    width: 48%;
+    margin-top: 20px;
+    color: #fff;
+    line-height: 30pt;
+}
+
+.about__advantages-list {
+    margin-bottom: 40px;
+}
+
+.about__advantages-link {
+    position: relative;
+    padding-right: 30px;
+    font-family: Fira Sans, sans-serif;
+    letter-spacing: 1px;
+    color: #fecc00;
+}
+
+.about__advantages-link:hover {
+    color: #b8adc8;
+}
+
+.about__advantages-link::after {
+    content: "";
+    position: absolute;
+	width: 20px;
+	height: 14px;
+    top: 3px;
+    right: 0;
+	background-image: url(./img/icon/arrow-yellow.png);
+	background-repeat: no-repeat;
+}
+
+.about__advantages-link:hover::after {
+	background-image: url(./img/icon/arrow-yellow-hover.png);
+}
+
+
+/* СТИЛИЗАЦИЯ BREEDS */
+
+.breeds {
+    display: flex;
+    flex-direction: column;
+    padding: 0 40px;
+    margin-bottom: 53px;
+}
+
+.breeds__title {
+    margin: 0 auto 100px;
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+.breeds__content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.breed-card {
+    margin-bottom: 92px;
+    width: 455px;
+}
+
+.breed-card__title {
+    margin-bottom: 17px;
+    font-size: 24px;
+}
+
+.breed-card__content {
+    display: flex;
+    align-items: start;
+}
+
+.breed-card__img {
+    margin-right: 17px;
+    border-radius: 100%;
+}
+
+.breed-card__content-inner {
+    display: flex;
+    flex-direction: column;
+    padding-top: 8px;
+}
+
+.breed-card__text {
+    margin-bottom: 35px;
+    color: #737274;
+    line-height: 20pt;
+}
+
+.breed-card__link {
+    font-family: Fira Sans, sans-serif;
+    position: relative;
+    color: #510fad;
+}
+
+.breed-card__link:hover {
+    position: relative;
+    color: #737274;
+}
+
+.breed-card__link::after {
+    content: "";
+    position: absolute;
+	width: 20px;
+	height: 14px;
+    top: 3px;
+    right: 115px;
+	background-image: url(./img/icon/arrow-blue.png);
+	background-repeat: no-repeat;
+}
+
+.breed-card__link:hover::after {
+	background-image: url(./img/icon/arrow-blue-hover.png);
+    display: inline-block;
+}
+
+
+/* СТИЛИЗАЦИЯ REVIEWS */
+
+.reviews {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 207px;
+    padding: 0 40px;
+}
+
+.reviews__title {
+    margin: 0 auto 80px;
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+.reviews__content {
+    display: flex;
+    justify-content: space-between;
+}
+
+.reviews__text {
+    position: relative;
+    max-width: 456px;
+}
+
+.reviews__text::before {
+    content: "";
+    position: absolute;
+	width: 80px;
+	height: 70px;
+    top: -45px;
+    left: 10px;
+	background-image: url(./img/quotes.png);
+	background-repeat: no-repeat;
+}
+
+.reviews__name {
+    margin-top: 35px;
+    margin-bottom: 10px;
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.reviews__date {
+    display: inline-block;
+    margin-bottom: 20px;
+    font-style: italic;
+	color: #737375;
+}
+
+.reviews__blockquote {
+    line-height: 20pt;
+}
+
+.reviews__img {
+    margin-bottom: 35px;
+    border-radius: 10px;
+	box-shadow: -6px 0px 40px 0 rgba(0,0,0, 0.4);
+}
+
+.reviews__more {
+    font-style: italic;
+    color: #737375;
+}
+
+.reviews__link {
+    font-family: Fira Sans, sans-serif;
+    letter-spacing: 1px;
+    color: #510fad;
+}
+
+.reviews__link:hover {
+    color: #737375;
+}
+
+
+/* СТИЛИЗАЦИЯ BLOG */
+
+.blog {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 140px;
+    padding: 110px 40px 100px;
+    background-image: url(./img/blog-backgroun.png);
+    background-repeat: no-repeat;
+}
+
+.blog__text {
+    display: flex;
+    flex-direction: column;
+    max-width: 428px;
+}
+
+.blog__title {
+    margin-top: 30px;
+    margin-bottom: 28px;
+    font-size: 36px;
+    color: #fff;
+    letter-spacing: 3px;
+}
+
+.blog__description {
+    margin-bottom: 50px;
+    color: #b8adc8;
+    line-height: 20pt;
+}
+
+.blog__link {
+    display: inline-block;
+    margin-right: 9px;
+    width: 27px;
+    height: 27px;
+    background-repeat: no-repeat;
+}
+
+.vk-yellow {
+    background-image: url(./img/icon/social-icon-vk.png);
+}
+
+.vk-yellow:hover {
+    background-image: url(./img/icon/social-icon-vk-hover.png);
+}
+
+.facebook-yellow {
+    background-image: url(./img/icon/social-icon-facebook.png);
+}
+
+.facebook-yellow:hover {
+    background-image: url(./img/icon/social-icon-facebook-hover.png);
+}
+
+.insta-yellow {
+    background-image: url(./img/icon/social-icon-instagram.png);
+}
+
+.insta-yellow:hover {
+    background-image: url(./img/icon/social-icon-instagram-hover.png);
+}
+
+.blog__cards {
+    display: flex;
+    justify-content: space-between;
+    width: 460px;
+}
+
+.blog-card {
+    width: 220px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: -6px 0px 40px 0 rgba(0,0,0, 0.4);
+}
+
+.blog-card:hover {
+    box-shadow: -6px 0px 70px 0 rgba(0,0,0, 0.7);
+}
+
+.blog-card__img {
+    border-radius: 10px 10px 0 0;
+}
+
+.blog-card__text {
+    margin-top: 24px;
+    margin-left: 10px;
+    margin-bottom: 20px;
+    max-width: 200px;
+    line-height: 20pt;
+    letter-spacing: 1px;
+}
+
+.blog-card__link {
+    display: inline-block;
+    position: relative;
+    padding-right: 30px;
+    font-family: Fira Sans, sans-serif;
+    margin-bottom: 20px;
+    margin-left: 10px;
+    color: #510fad;
+}
+
+.blog-card__link:hover {
+    color: #737274;
+}
+
+.blog-card__link::after {
+    content: "";
+    position: absolute;
+	width: 20px;
+	height: 14px;
+    top: 3px;
+    right: 0;
+	background-image: url(./img/icon/arrow-blue.png);
+	background-repeat: no-repeat;
+}
+
+.blog-card__link:hover::after {
+	background-image: url(./img/icon/arrow-blue-hover.png);
+    display: inline-block;
+}
+
+
+/* СТИЛИЗАЦИЯ CONTACTS */
+
+.contacts {
+    margin-bottom: 110px;
+    padding: 0 45px;
+}
+
+.contacts__title {
+    margin-bottom: 40px;
+    font-size: 36px;
+    letter-spacing: 3px;
+}
+
+.contacts__content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.contact-card {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 35px;
+    width: 48%;
+}
+
+.contacts-card__title {
+    margin-bottom: 15px;
+    color: #737274;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.contact-card__mail {
+    color: #202020;
+}
+
+.contact-card__mail:hover {
+    color: #510fad;
+}
+
+.contact-card__phone {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #202020;
+}
+
+.contact-card__phone:hover {
+    color: #510fad;
+}
+
+
+/* СТИЛИЗАЦИЯ FOOTER */
+
+.page-footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 2px 90px;
+    max-width: 940px;
+    border-top: 2px solid #737274;
+}
+
+.footer-nav {
+    display: flex;
+}
+
+.footer-nav__link {
+    margin-right: 29px;
+    color: #737274;
+}
+
+.page-footer__link {
+    display: inline-block;
+    margin-left: 9px;
+    width: 27px;
+    height: 27px;
+    background-repeat: no-repeat;
+}
+
+.vk-blue {
+    background-image: url(./img/icon/social-icon-vk-blue.png);
+}
+
+.vk-blue:hover {
+    background-image: url(./img/icon/social-icon-vk-bl-hover.png);
+}
+
+.facebook-blue {
+    background-image: url(./img/icon/social-icon-facebook-blue.png);
+}
+
+.facebook-blue:hover {
+    background-image: url(./img/icon/social-icon-facebook-bl-hover.png);
+}
+
+.insta-blue {
+    background-image: url(./img/icon/social-icon-instagram-blue.png);
+}
+
+.insta-blue:hover {
+    background-image: url(./img/icon/social-icon-instagram-bl-hover.png);
+}
